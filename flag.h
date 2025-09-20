@@ -1,4 +1,4 @@
-// from https://github.com/tsoding/flag.h - LICENSE: MIT
+// from https://github.com/tsoding/flag.h - LICENSE: MIT, Alexey Kutepov
 // flag.h -- v1.4.1 -- command-line flag parsing
 //
 //   Inspired by Go's flag module: https://pkg.go.dev/flag

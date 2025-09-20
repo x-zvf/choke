@@ -1,8 +1,4 @@
-/* choke.c v1.0.0 - slow down pipes
- *
- * (c)2025 Peter Bohner (xzvf)
- * LICENSED under MIT, see ./LICENSE */
-
+/* choke.c v1.0.0 - slow down pipes. see ./LICENSE */
 #include <time.h>
 #include <unistd.h>
 
